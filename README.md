@@ -66,6 +66,14 @@ Sinta-se à vontade para explorar os repositórios. Feedbacks e sugestões são 
 ### 💻 Softwares e ferramentas
 <img 
     align="left" 
+    alt="NodeJS" 
+    title="NodeJS"
+    width="30px" 
+    style="padding-right: 20px;" 
+    src="https://api.devicons.dev.br/icon?icons=NodeJS&size=20&theme=dark&perline=1"
+/>
+<img 
+    align="left" 
     alt="LaTeX" 
     title="LaTeX"
     width="30px" 
@@ -96,6 +104,7 @@ Sinta-se à vontade para explorar os repositórios. Feedbacks e sugestões são 
     style="padding-right: 20px;" 
     src="https://devicon-website.vercel.app/api/latex/original.svg?color=%23FFFFFF"
 />
+
 <br>
 
 
