@@ -1,6 +1,6 @@
 # **João Gabriel**
 
-Olá visitante! Me João Gabriel Feriato do Nascimento, tenho 25 anos, sou natural do Paraná e sou formado em Ciências Biológicas.
+Olá visitante! Me chamo João Gabriel Feriato do Nascimento, tenho 25 anos, sou natural do Paraná e sou formado em Ciências Biológicas.
 
 Atualmente, estou em processo de transição de carreira para a área de Quality Assurance (QA), motivado pelo interesse em garantir a qualidade, a confiabilidade e a boa experiência do usuário em softwares e sistemas. Venho me dedicando de forma contínua ao aprendizado de programação, fundamentos de testes de software e automações de testes, buscando unir meu raciocínio analítico e científico — desenvolvido durante a graduação — com as boas práticas da área de tecnologia.
 
