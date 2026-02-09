@@ -6,7 +6,8 @@ Atualmente, estou em processo de transição de carreira para a área de Quality
 
 Neste repositório, você encontrará projetos que desenvolvi ao longo desse processo de transição, incluindo estudos, exercícios práticos e aplicações voltadas para testes manuais e automação. Cada projeto representa uma etapa da minha evolução e do meu comprometimento em construir uma base sólida para atuar profissionalmente como QA.
 
-Sinta-se à vontade para explorar os repositórios. Feedbacks e sugestões são sempre bem-vindos! 🚀
+Sinta-se à vontade para explorar os repositórios. <br>
+Feedbacks e sugestões são sempre bem-vindos! 🚀
 ---
 
 ### 🤖 Linguagens e tecnologias em aprendizado
